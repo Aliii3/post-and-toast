@@ -110,7 +110,7 @@ export function PackagesSection() {
                       role="tab"
                       aria-selected={isActive}
                       onClick={() => setSelectedCountry(country.code)}
-                      className={`inline-flex items-center gap-2 rounded-full px-5 py-2 text-xs sm:text-sm font-bold transition cursor-pointer ${
+                      className={`inline-flex items-center gap-1.5 sm:gap-2 rounded-full px-3.5 sm:px-5 py-2 text-xs sm:text-sm font-bold transition cursor-pointer ${
                         isActive
                           ? "bg-black text-white"
                           : "text-black/75 hover:bg-[#FAF8F3] hover:text-black"
@@ -207,7 +207,7 @@ export function PackagesSection() {
                           <div className="pt-1">
                             <Link
                               href={`/payment-checkout?pkg=${pkg.id}`}
-                              className={`group inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-xs font-extrabold uppercase tracking-[0.14em] transition ${theme.cta}`}
+                              className={`group inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full px-7 py-3.5 text-xs font-extrabold uppercase tracking-[0.14em] transition ${theme.cta}`}
                             >
                               <span>{copy.packages.cta}</span>
                               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -224,7 +224,7 @@ export function PackagesSection() {
                               className="h-full w-full object-cover object-center"
                             />
                             <span
-                              className={`absolute top-4 end-4 rounded-full px-4 py-1.5 text-[11px] font-extrabold uppercase tracking-wider shadow-lg ${theme.badge}`}
+                              className={`absolute top-3 sm:top-4 end-3 sm:end-4 rounded-full px-3 sm:px-4 py-1 sm:py-1.5 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider shadow-lg ${theme.badge}`}
                               dir="ltr"
                             >
                               {isAr ? "تبدأ من " : "STARTING AT "}

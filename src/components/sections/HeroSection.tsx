@@ -49,10 +49,10 @@ export function HeroSection() {
             </p>
 
             {/* Primary Pill CTAs */}
-            <div className="flex flex-wrap items-center gap-3.5 pt-1">
+            <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 pt-1">
               <a
                 href="#packages"
-                className="group inline-flex items-center gap-2 rounded-full bg-[#FF0E0E] px-7 py-4 text-xs sm:text-sm font-extrabold uppercase tracking-[0.12em] text-white shadow-[0_12px_28px_rgba(255,14,14,0.28)] transition hover:bg-black"
+                className="group inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full bg-[#FF0E0E] px-7 py-4 text-xs sm:text-sm font-extrabold uppercase tracking-[0.12em] text-white shadow-[0_12px_28px_rgba(255,14,14,0.28)] transition hover:bg-black"
               >
                 <span>{isAr ? "ابدأ حملتك الآن" : "Start Your Campaign"}</span>
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -60,7 +60,7 @@ export function HeroSection() {
 
               <Link
                 href="/our-work"
-                className="inline-flex items-center gap-2 rounded-full border-[1.5px] border-black bg-white px-7 py-4 text-xs sm:text-sm font-extrabold uppercase tracking-[0.12em] text-black transition hover:bg-black hover:text-white"
+                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full border-[1.5px] border-black bg-white px-7 py-4 text-xs sm:text-sm font-extrabold uppercase tracking-[0.12em] text-black transition hover:bg-black hover:text-white"
               >
                 <Play className="h-3.5 w-3.5 fill-current" />
                 <span>{isAr ? "شاهد أعمالنا" : "Explore Our Work"}</span>
@@ -103,26 +103,26 @@ export function HeroSection() {
             transition={{ duration: 0.55, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-6"
           >
-            <div className="grid grid-cols-12 gap-3.5 sm:gap-4 items-stretch">
+            <div className="grid grid-cols-12 gap-2.5 sm:gap-4 items-stretch">
               {/* Tall Primary Real Creator Shoot */}
-              <div className="col-span-7 relative overflow-hidden rounded-[26px] border-2 border-black bg-white shadow-[0_20px_50px_rgba(0,0,0,0.09)] aspect-[4/5]">
+              <div className="col-span-7 relative overflow-hidden rounded-[20px] sm:rounded-[26px] border-2 border-black bg-white shadow-[0_20px_50px_rgba(0,0,0,0.09)] aspect-[4/5]">
                 <img
                   src="/images/ig/ig-07.jpg"
                   alt="Post & Toast Creators Shoot"
                   className="h-full w-full object-cover object-top"
                 />
-                <span className="absolute top-3.5 start-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#FFD23F] border border-black px-3 py-1 text-[11px] font-extrabold text-black shadow-sm">
+                <span className="absolute top-2.5 sm:top-3.5 start-2.5 sm:start-3.5 inline-flex items-center gap-1 rounded-full bg-[#FFD23F] border border-black px-2.5 sm:px-3 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-extrabold text-black shadow-sm">
                   <Sparkles className="h-3 w-3" />
-                  {isAr ? "صناع محتوى حقيقيون" : "Real Creators"}
+                  {isAr ? "صناع محتوى" : "Real Creators"}
                 </span>
-                <span className="absolute bottom-3.5 end-3.5 rounded-full bg-[#FF0E0E] px-3 py-1 text-[11px] font-extrabold text-white shadow-sm">
+                <span className="absolute bottom-2.5 sm:bottom-3.5 end-2.5 sm:end-3.5 rounded-full bg-[#FF0E0E] px-2.5 sm:px-3 py-0.5 sm:py-1 text-[10px] sm:text-[11px] font-extrabold text-white shadow-sm">
                   +182% CTR
                 </span>
               </div>
 
               {/* Right Stacked 2 Crisp Colorful Reels */}
-              <div className="col-span-5 grid grid-rows-2 gap-3.5 sm:gap-4">
-                <div className="relative overflow-hidden rounded-[22px] border-2 border-black bg-white shadow-md">
+              <div className="col-span-5 grid grid-rows-2 gap-2.5 sm:gap-4">
+                <div className="relative overflow-hidden rounded-[18px] sm:rounded-[22px] border-2 border-black bg-white shadow-md">
                   <img
                     src="/images/ig/ig-02.jpg"
                     alt="Zeina Arafa Food UGC"

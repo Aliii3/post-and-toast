@@ -35,17 +35,17 @@ export function CreatorBanner() {
                 {copy.creatorBanner.description}
               </p>
 
-              <div className="pt-3 flex flex-wrap items-center gap-3.5">
+              <div className="pt-3 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
                 <Link
                   href="/creators-info"
-                  className="group inline-flex items-center justify-center gap-2 rounded-full bg-black px-8 py-4 text-xs sm:text-sm font-extrabold uppercase tracking-[0.14em] text-white transition hover:bg-[#FAF8F3] hover:text-black"
+                  className="group inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full bg-black px-8 py-4 text-xs sm:text-sm font-extrabold uppercase tracking-[0.14em] text-white transition hover:bg-[#FAF8F3] hover:text-black"
                 >
                   <span>{copy.creatorBanner.cta}</span>
                   <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </Link>
                 <Link
                   href="/creator"
-                  className="inline-flex items-center rounded-full border border-white/50 px-6 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider text-white transition hover:bg-white hover:text-black"
+                  className="inline-flex w-full sm:w-auto items-center justify-center rounded-full border border-white/50 px-6 py-4 text-xs sm:text-sm font-bold uppercase tracking-wider text-white transition hover:bg-white hover:text-black"
                 >
                   {copy.nav.creators}
                 </Link>

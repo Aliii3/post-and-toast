@@ -86,7 +86,7 @@ export function Navbar() {
             className="shrink-0 focus:outline-none ps-1"
             aria-label="Post & Toast Home"
           >
-            <BrandLogo variant="dark" className="h-9 sm:h-10 w-auto" />
+            <BrandLogo variant="dark" className="h-8 sm:h-10 w-auto" />
           </Link>
 
           {/* Desktop Center Segmented Pill Nav */}
@@ -154,7 +154,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => setMenuOpen((o) => !o)}
-              className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-black text-white cursor-pointer"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-black text-white cursor-pointer"
               aria-label="Toggle Menu"
               aria-expanded={menuOpen}
             >

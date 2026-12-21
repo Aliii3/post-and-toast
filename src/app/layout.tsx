@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Plus_Jakarta_Sans, Almarai } from "next/font/google";
 import "./globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
@@ -27,6 +27,13 @@ const almarai = Almarai({
   display: "swap",
 });
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#FAF8F3",
+};
+
 export const metadata: Metadata = {
   title: "Post & Toast — UGC Ads & Creator Marketing Studio",
   description:
@@ -53,7 +60,7 @@ export default function RootLayout({
       <body className="min-h-screen flex flex-col bg-[#FAF8F3] text-[#0A0A0A] antialiased">
         <LanguageProvider>
           <Navbar />
-          <main className="flex-1 pt-[82px] sm:pt-[88px]">{children}</main>
+          <main className="flex-1 pt-[74px] sm:pt-[86px]">{children}</main>
           <Footer />
           <FloatingWhatsApp />
         </LanguageProvider>

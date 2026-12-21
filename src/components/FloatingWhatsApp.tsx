@@ -16,9 +16,9 @@ export function FloatingWhatsApp() {
       target="_blank"
       rel="noreferrer"
       aria-label={label}
-      className={`fixed bottom-6 ${
-        isRtl ? "left-6" : "right-6"
-      } z-40 group flex items-center gap-2.5 rounded-full bg-black px-4 py-3 text-sm font-bold text-white shadow-[0_12px_32px_rgba(0,0,0,0.35)] border border-[#FF0E0E]/60 transition-all duration-200 hover:bg-[#FF0E0E] hover:scale-105`}
+      className={`fixed bottom-4 sm:bottom-6 ${
+        isRtl ? "left-4 sm:left-6" : "right-4 sm:right-6"
+      } z-40 group flex items-center gap-2.5 rounded-full bg-black p-3.5 sm:px-4 sm:py-3 text-sm font-bold text-white shadow-[0_12px_32px_rgba(0,0,0,0.35)] border border-[#FF0E0E]/60 transition-all duration-200 hover:bg-[#FF0E0E] hover:scale-105`}
     >
       <span className="relative flex h-2.5 w-2.5">
         <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#FF0E0E] opacity-85 group-hover:bg-white" />

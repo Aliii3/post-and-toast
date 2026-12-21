@@ -93,7 +93,7 @@ function CheckoutContent() {
                   required
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 px-4 py-3.5 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 px-4 py-3.5 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
               </div>
 
@@ -107,7 +107,7 @@ function CheckoutContent() {
                     required
                     value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                    className="w-full rounded-xl border border-black/20 px-4 py-3.5 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                    className="w-full rounded-xl border border-black/20 px-4 py-3.5 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                   />
                 </div>
 
@@ -120,7 +120,7 @@ function CheckoutContent() {
                     required
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
-                    className="w-full rounded-xl border border-black/20 px-4 py-3.5 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                    className="w-full rounded-xl border border-black/20 px-4 py-3.5 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                   />
                 </div>
               </div>
@@ -134,7 +134,7 @@ function CheckoutContent() {
                   placeholder="https://yourbrand.com"
                   value={form.website}
                   onChange={(e) => setForm({ ...form, website: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 px-4 py-3.5 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 px-4 py-3.5 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
               </div>
 
@@ -146,7 +146,7 @@ function CheckoutContent() {
                   rows={3}
                   value={form.notes}
                   onChange={(e) => setForm({ ...form, notes: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20 resize-none"
+                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20 resize-none"
                 />
               </div>
 
@@ -187,7 +187,7 @@ function CheckoutContent() {
               value={selectedPkgId}
               onChange={(e) => setSelectedPkgId(e.target.value)}
               aria-label={cf.selectedPackage}
-              className="w-full rounded-xl border border-white/20 bg-white/10 px-4 py-3 text-sm font-bold text-white focus:border-[#FF0E0E] focus:outline-none"
+              className="w-full rounded-xl border border-white/20 bg-white/10 px-4 py-3 text-base sm:text-sm font-bold text-white focus:border-[#FF0E0E] focus:outline-none"
             >
               {packagesData.map((p) => (
                 <option key={p.id} value={p.id} className="bg-black text-white">

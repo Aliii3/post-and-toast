@@ -109,7 +109,7 @@ export default function CreatorsInfoPage() {
                   required
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
               </div>
 
@@ -122,7 +122,7 @@ export default function CreatorsInfoPage() {
                   required
                   value={form.mobile}
                   onChange={(e) => setForm({ ...form, mobile: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
               </div>
             </div>
@@ -137,7 +137,7 @@ export default function CreatorsInfoPage() {
                   required
                   value={form.email}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
               </div>
 
@@ -151,7 +151,7 @@ export default function CreatorsInfoPage() {
                   placeholder={locale === "ar" ? "القاهرة، مصر" : "Cairo, Egypt"}
                   value={form.location}
                   onChange={(e) => setForm({ ...form, location: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
               </div>
             </div>
@@ -168,7 +168,7 @@ export default function CreatorsInfoPage() {
                   required
                   value={form.age}
                   onChange={(e) => setForm({ ...form, age: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
               </div>
 
@@ -180,7 +180,7 @@ export default function CreatorsInfoPage() {
                   required
                   value={form.gender}
                   onChange={(e) => setForm({ ...form, gender: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 bg-white px-4 py-3 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 bg-white px-4 py-3 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 >
                   <option value="">—</option>
                   <option value="female">{f.female}</option>
@@ -197,7 +197,7 @@ export default function CreatorsInfoPage() {
                   placeholder="English - Arabic"
                   value={form.languages}
                   onChange={(e) => setForm({ ...form, languages: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 px-4 py-3 text-base sm:text-sm focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
               </div>
             </div>
@@ -215,7 +215,7 @@ export default function CreatorsInfoPage() {
                   placeholder="https://instagram.com/username"
                   value={form.instagram}
                   onChange={(e) => setForm({ ...form, instagram: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 bg-white px-4 py-3 text-sm disabled:opacity-45 focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 bg-white px-4 py-3 text-base sm:text-sm disabled:opacity-45 focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
                 <label className="inline-flex items-center gap-2 text-xs font-medium text-black/75 cursor-pointer">
                   <input
@@ -238,7 +238,7 @@ export default function CreatorsInfoPage() {
                   placeholder="https://tiktok.com/@username"
                   value={form.tiktok}
                   onChange={(e) => setForm({ ...form, tiktok: e.target.value })}
-                  className="w-full rounded-xl border border-black/20 bg-white px-4 py-3 text-sm disabled:opacity-45 focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
+                  className="w-full rounded-xl border border-black/20 bg-white px-4 py-3 text-base sm:text-sm disabled:opacity-45 focus:border-[#FF0E0E] focus:outline-none focus:ring-2 focus:ring-[#FF0E0E]/20"
                 />
                 <label className="inline-flex items-center gap-2 text-xs font-medium text-black/75 cursor-pointer">
                   <input

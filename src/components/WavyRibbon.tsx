@@ -36,7 +36,7 @@ export function WavyRibbon({
     >
       <svg
         viewBox="0 0 1440 124"
-        preserveAspectRatio="none"
+        preserveAspectRatio="xMidYMid slice"
         className="block w-full h-[64px] sm:h-[82px] lg:h-[96px]"
       >
         {/* Solid Wavy Ribbon Band */}

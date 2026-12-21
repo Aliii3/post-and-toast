@@ -120,13 +120,13 @@ export function WhyUgcSection() {
           <div className="lg:col-span-7 flex flex-col bg-white border-t lg:border-t-0 border-black/15">
             {/* Pill Headers Row */}
             <div className="grid grid-cols-2 border-b border-black/15">
-              <div className="py-6 px-4 flex justify-center items-center border-e border-black/15">
-                <span className="rounded-full border border-black px-6 py-1.5 text-xs font-extrabold uppercase tracking-[0.18em] text-black">
+              <div className="py-4 sm:py-6 px-2 sm:px-4 flex justify-center items-center border-e border-black/15">
+                <span className="rounded-full border border-black px-3.5 sm:px-6 py-1 sm:py-1.5 text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.14em] sm:tracking-[0.18em] text-black">
                   {isAr ? "العلامات التجارية" : "BRANDS"}
                 </span>
               </div>
-              <div className="py-6 px-4 flex justify-center items-center">
-                <span className="rounded-full border border-[#FF0E0E] bg-[#FF0E0E] px-6 py-1.5 text-xs font-extrabold uppercase tracking-[0.18em] text-white">
+              <div className="py-4 sm:py-6 px-2 sm:px-4 flex justify-center items-center">
+                <span className="rounded-full border border-[#FF0E0E] bg-[#FF0E0E] px-3.5 sm:px-6 py-1 sm:py-1.5 text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.14em] sm:tracking-[0.18em] text-white">
                   {isAr ? "المستهلكون" : "CONSUMERS"}
                 </span>
               </div>
@@ -136,26 +136,26 @@ export function WhyUgcSection() {
             <div className="flex-1 divide-y divide-black/15">
               {rows.map((row, idx) => (
                 <div key={idx} className="grid grid-cols-2">
-                  <div className="p-6 sm:p-8 text-center space-y-2 border-e border-black/15 flex flex-col justify-center">
+                  <div className="p-4 sm:p-7 text-center space-y-2 border-e border-black/15 flex flex-col justify-center">
                     <p
-                      className="display-heading text-3xl sm:text-4xl text-black tabular-nums"
+                      className="display-heading text-2xl sm:text-4xl text-black tabular-nums"
                       dir="ltr"
                     >
                       {row.leftStat}
                     </p>
-                    <p className="text-[11px] sm:text-xs font-medium uppercase tracking-wide leading-relaxed text-black/65 max-w-[26ch] mx-auto">
+                    <p className="text-[10px] sm:text-xs font-medium uppercase tracking-wide leading-relaxed text-black/65 max-w-[26ch] mx-auto">
                       {row.leftText}
                     </p>
                   </div>
 
-                  <div className="p-6 sm:p-8 text-center space-y-2 flex flex-col justify-center">
+                  <div className="p-4 sm:p-7 text-center space-y-2 flex flex-col justify-center">
                     <p
-                      className="display-heading text-3xl sm:text-4xl text-[#FF0E0E] tabular-nums"
+                      className="display-heading text-2xl sm:text-4xl text-[#FF0E0E] tabular-nums"
                       dir="ltr"
                     >
                       {row.rightStat}
                     </p>
-                    <p className="text-[11px] sm:text-xs font-medium uppercase tracking-wide leading-relaxed text-black/65 max-w-[26ch] mx-auto">
+                    <p className="text-[10px] sm:text-xs font-medium uppercase tracking-wide leading-relaxed text-black/65 max-w-[26ch] mx-auto">
                       {row.rightText}
                     </p>
                   </div>

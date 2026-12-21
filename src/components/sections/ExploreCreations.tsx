@@ -14,9 +14,9 @@ export function ExploreCreations() {
   const [activeReel, setActiveReel] = useState<CreationItem | null>(null);
 
   const featuredPolaroids = [
-    { reel: creationsData[2], tilt: "-rotate-6 md:-rotate-[7deg] md:translate-y-8" },
+    { reel: creationsData[2], tilt: "-rotate-2 md:-rotate-[7deg] md:translate-y-8" },
     { reel: creationsData[0], tilt: "rotate-0 z-20 md:-translate-y-4" },
-    { reel: creationsData[1], tilt: "rotate-6 md:rotate-[7deg] md:translate-y-8" },
+    { reel: creationsData[1], tilt: "rotate-2 md:rotate-[7deg] md:translate-y-8" },
   ];
 
   return (
